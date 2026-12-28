@@ -2,7 +2,7 @@
 tags:
   - TODO
 ---
-# 🚀 AI Preparation — 5-Day Roadmap
+	c# 🚀 AI Preparation — 5-Day Roadmap
 
 ## Day 1 — Environment Setup
 
@@ -44,11 +44,11 @@ tags:
 - [x] Understand Features and Targets
 - [x] Separate input features (`X`) and target (`y`)
 - [x] Split the dataset into training and testing sets
-- [ ] Create a Linear Regression model
-- [ ] Train the model using `fit()`
-- [ ] Make predictions using `predict()`
-- [ ] Evaluate the model using Mean Absolute Error (MAE)
-- [ ] Compare actual and predicted values
+- [x] Create a Linear Regression model
+- [x] Train the model using `fit()`
+- [x] Make predictions using `predict()`
+- [x] Evaluate the model using Mean Absolute Error (MAE)
+- [x] Compare actual and predicted values
 
 ## Day 5 — Complete the Mini Project
 
@@ -58,15 +58,3 @@ tags:
 - [ ] Analyze model performance and limitations
 - [ ] Write an English README
 - [ ] Commit and push the final project to GitHub
-
----
-
-## 📈 Overall Project Progress
-
-**23 / 40 Tasks Completed**
-
-**57.5% Completed — 17 Tasks Remaining**
-
-📍 Current Position: Day 3 — Exploratory Data Analysis
-
-🎯 Next Action: Create a histogram of `median_house_value`.
