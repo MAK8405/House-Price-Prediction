@@ -1,0 +1,29 @@
+
+{
+    "github.copilot.chat.commitMessageGeneration.instructions": [
+        {
+            "text": "Generate concise, meaningful commit messages using the Conventional Commits specification."
+        },
+        {
+            "text": "Use the format: <type>(<scope>): <description>."
+        },
+        {
+            "text": "Use appropriate types such as feat, fix, docs, refactor, test, chore, and style."
+        },
+        {
+            "text": "Write descriptions in the imperative mood, starting with a lowercase verb."
+        },
+        {
+            "text": "Keep the subject line under 72 characters."
+        },
+        {
+            "text": "Do not add unnecessary explanations, emojis, or decorative formatting."
+        },
+        {
+            "text": "Only describe changes that are actually present in the Git diff. Never assume or invent functionality."
+        },
+        {
+    "text": "Before generating a commit message, carefully analyze the entire Git diff, including added, modified, and deleted files. Understand the purpose of each change and how the changes relate to one another. Prioritize the actual functionality and intent of the changes rather than simply describing modified filenames or code fragments. Do not infer intentions that cannot be supported by the diff."
+        }
+    ]
+}
