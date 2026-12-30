@@ -52,9 +52,9 @@ tags:
 
 ## Day 5 — Complete the Mini Project
 
-- [ ] Clean and organize the notebook
-- [ ] Remove unnecessary code and fix notebook cells
-- [ ] Document the project workflow
-- [ ] Analyze model performance and limitations
-- [ ] Write an English README
+- [x] Clean and organize the notebook
+- [x] Remove unnecessary code and fix notebook cells
+- [x] Document the project workflow
+- [x] Analyze model performance and limitations ✅ 2026-12-30
+- [x] Write an English README ✅ 2026-12-30
 - [ ] Commit and push the final project to GitHub
